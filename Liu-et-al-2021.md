@@ -1,5 +1,5 @@
 # Muscle : semi-non negative joint decomposition of multiple single cell tensors
-[[https://github.com/kp223/Muscle/tree/main/figures/intro.jpg|alt=octocat]]]
+[[https://github.com/kp223/Muscle/tree/main/figures/intro.jpg|alt=octocat]]
 
 
 ## Muscle Usage
