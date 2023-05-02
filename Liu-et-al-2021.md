@@ -2,7 +2,7 @@
 
 
 
-[[https://github.com/kp223/Muscle/blob/main/figures/Figure_intro.jpg|alt=Muscle diagram]]
+![](https://github.com/kp223/Muscle/blob/main/figures/Figure_intro.jpg)
 
 
 
