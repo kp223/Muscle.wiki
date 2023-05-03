@@ -201,7 +201,7 @@ Please specify the mCG matrix rank value based on the singular value 'svd_mCG_pl
 
 ### 3. Data description
 
-This section gives a brief overview of the example data. The data is in the directory **/{Muscle directory}/data/Liu2021**.
+This section gives a brief overview of the example data. The data is in the directory **/{Muscle directory}/data/Li2019**.
 
 
 
