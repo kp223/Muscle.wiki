@@ -72,7 +72,7 @@ chr_num=20
 
 
 #directory of the data
-dir_data="{Muscle directory}/data/example"
+dir_data="{Muscle directory}/data/Li2019"
 
 #directory of the functions
 dir_functions="{Muscle directory}/code/functions"
