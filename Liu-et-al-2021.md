@@ -30,7 +30,7 @@ This section gives instruction for running the example data [(Liu et al. 2021 da
 Data can be downloaded from [this link](https://drive.google.com/drive/folders/18wmHF99eRvq2vZbjPZLD8pW1e8VFwX1o?usp=sharing). Make sure that you download the data to the directory (or folder) that you cloned Muscle to. e.g., If the directory of Muscle is '/Users/kp223/Muscle', the directory for the data you downloaded from the link should be '/Users/kp223/Muscle/data'. Make sure to unpack the compressed ".gz" files using the code below.
 
 ```
-gunzip /{Muscle directory}/data/example/*.gz
+gunzip /{Muscle directory}/data/Liu2021/*.gz
 ```
 
 
@@ -60,7 +60,7 @@ chr_num=20
 
 
 #directory of the data
-dir_data="{Muscle directory}/data/example"
+dir_data="{Muscle directory}/data/Liu2021"
 
 #directory of the functions
 dir_functions="{Muscle directory}/code/functions"
@@ -112,13 +112,13 @@ does not exist.
 
 
 #Directory of data: The directory should contain hic_df.qs and chrom.sizes file.
-dir_data="{Muscle directory}/data/example"
+dir_data="{Muscle directory}/data/Liu2021"
 
 #Directory of functions
 dir_functions="{Muscle directory}/code/functions"
 
 #Directory where Muscle output goes into
-dir_out="{Muscle directory}/results/example"
+dir_out="{Muscle directory}/results/Liu2021"
 
 
 
@@ -184,7 +184,7 @@ Please specify the mCH matrix rank value based on the singular value 'svd_mCH_pl
 
 ### 3. Data description
 
-This section gives a brief overview of the example data. The data is in the directory **/{Muscle directory}/data/example**.
+This section gives a brief overview of the example data. The data is in the directory **/{Muscle directory}/data/Liu2021**.
 
 
 
@@ -255,7 +255,7 @@ color_sch[5]="black"
 color_sch[4]='red'
 
 
-dir_out='{Muscle directory}/results/example/'
+dir_out='{Muscle directory}/results/Liu2021/'
 
 Muscle_result=readRDS(paste0(dir_out,'HiC_result_final__rank35.rds'))
 
