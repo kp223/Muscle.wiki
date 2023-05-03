@@ -67,57 +67,25 @@ dir_functions="{Muscle directory}/code/functions"
 #Initial maximum rank of SVD of HiC
 exploration_rank=150
 
-#debias?
-debias=FALSE
-
-#Replace only zero entries with impuation
-only_zero_entries=TRUE
-
-#server names for gnu parallel. If exists, list them with comma without space. e.g., server01,server02
-ssh=NULL
-
-#If GNU parllel exists, type TRUE. Otherwise, FALSE. 
-GNU=TRUE
-
-
-#chromosome size file name within the data directory.
-sizefile='mm9.chrom.sizes'
-
-
-
-#number of chromosomes (23(Human) or 20(Mouse))
-chr_num=20
-
-
-#directory of the data
-dir_data="{Muscle directory}/data/example"
-
-#directory of the functions
-dir_functions="{Muscle directory}/code/functions"
-
-
-#Initial maximum rank of SVD of HiC
-exploration_rank=150
-
 #Do you want debiasing? (Yes: TRUE, No: FALSE)
-debias=TRUE
+debias=FALSE
 
 #Replace only zero entries with impuation (Yes: TRUE, No: FALSE)
 only_zero_entries=FALSE
 
 
 #If GNU parllel exists, type TRUE. Otherwise, FALSE. 
-GNU=TRUE
+GNU=FALSE
 
 
 #server names for gnu parallel. If exists, list them with comma without space. e.g., 'server01,server02'
-#ssh=NULL
-ssh='hodor01,hodor02,hodor03'
+ssh=NULL
+#ssh='hodor01,hodor02,hodor03'
 
 
 #chromosome size file name within the data directory.
-sizefile='mm10.chrom.sizes'
-#sizefile='mm9.chrom.sizes'
+sizefile='mm9.chrom.sizes'
+#sizefile='mm10.chrom.sizes'
 #sizefile='hg19.chrom.sizes'
 
 
@@ -142,13 +110,13 @@ does not exist.
 
 
 #Directory of data: The directory should contain hic_df.qs and chrom.sizes file.
-dir_data="{Muscle directory}/data/example"
+dir_data="{Muscle directory}/data/Li2019"
 
 #Directory of functions
 dir_functions="{Muscle directory}/code/functions"
 
 #Directory where Muscle output goes into
-dir_out="{Muscle directory}/results/example"
+dir_out="{Muscle directory}/results/Li2019"
 
 
 
@@ -158,9 +126,9 @@ exploration_rank=150
 
 #Modality of the tensors. #(only 3 choices available : "All", or "HiC", or "HiC+CG")
 
-modality="All" #When all Hi-C, mCG, mCH are analyzed
+#modality="All" #When all Hi-C, mCG, mCH are analyzed
 #modality="HiC" #When only Hi-C is analyzed
-#modality="HiC+CG" #when only Hi-C and mCG are analyzed
+modality="HiC+CG" #when only Hi-C and mCG are analyzed
 
 
 # If bulk TAD information exists, set it as TRUE. Otherwise, FALSE
@@ -168,18 +136,20 @@ modality="All" #When all Hi-C, mCG, mCH are analyzed
 Bulk_exist=FALSE
 
 #If GNU parllel exists, type TRUE. Otherwise, FALSE. 
-GNU=TRUE
+#GNU=TRUE
+GNU=FALSE
 
 #tolerance level for each rank 1 update 
 tol=0.00001
 
 
 #maximum number of iterations for each rank 1 update
-maxiter=10
+maxiter=5
 
 #servers should be listed without any space in between. If you are not using multiple servers for GNU parallel, leave it as ssh=NULL
 #For example, ssh='hodor01,hodor02,hodor03'
-ssh='hodor01,hodor02,hodor03'
+#ssh='hodor01,hodor02,hodor03'
+ssh=NULL
 
 ```
 
@@ -201,11 +171,9 @@ bash Muscle.sh
 
 
 ```
-Please specify the rank value based on the singular value 'svd_plot.pdf' and hit enter (skipping will give rank=30) : 40
+Please specify the rank value based on the singular value 'svd_plot.pdf' and hit enter (skipping will give rank=30) : 15
 
-Please specify the mCG matrix rank value based on the singular value 'svd_mCG_plot.pdf' and hit enter (skipping will give rank=30) : 30
-
-Please specify the mCH matrix rank value based on the singular value 'svd_mCH_plot.pdf' and hit enter (skipping will give rank=30) : 35
+Please specify the mCG matrix rank value based on the singular value 'svd_mCG_plot.pdf' and hit enter (skipping will give rank=30) : 10
 
 ```
 
