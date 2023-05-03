@@ -4,25 +4,43 @@
 
 ![](https://github.com/kp223/Muscle/blob/main/figures/Figure_intro.jpg)
 
-
-
 ## Muscle Usage
 
 ### 1. Preparation
 
+
+First of all, before cloning the muscle github package, go to the right directory that you would like to implement Muscle. In the cmd terminal, do
+
+```
+cd {Muscle directory}
+```
+
+then go on to the next step. {Muscle directory} could be /Users/kp223/Muscle.
+
+
 #### 1. Repository clone
 
+For cloning the github repository, again on the cmd terminal, run the linux code 
+
+```
 git clone https://github.com/kp223/Muscle.git
+```
+
+For R, we need the requirements as below : 
+
 
 -   R: [R installation](https://www.r-project.org)  (>=4.2.1)
 -   parallel (Not required, but highly recommended)
 
 #### 2. Install/load required R packages
 
+In R, run those codes that download the required packages for running Muscle.
+
 ```
 install.packages('pacman')
-pacman::p_load(MASS,Matrix,dplyr,rTensor,reshape2,Rcpp,foreach,inline,parallel,doParallel,RSpectra,qs,gtools)
+pacman::p_load(MASS,Matrix,dplyr,rTensor,reshape2,Rcpp,RcppArmadillo,foreach,inline,parallel,doParallel,RSpectra,qs,gtools)
 ```
+
 
 
 ### 2. Code description
