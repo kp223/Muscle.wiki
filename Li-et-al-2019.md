@@ -272,6 +272,6 @@ print(Muscle_all)
 
 ```
 
-![Muscle_UMAP_example](https://github.com/kp223/Muscle/blob/main/figures/Muscle_UMAP_example.jpg)
+![Muscle_UMAP_example](https://github.com/kp223/Muscle/blob/main/figures/Muscle_UMAP_example_Li.png)
 
 
