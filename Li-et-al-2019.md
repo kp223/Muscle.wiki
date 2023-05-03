@@ -188,6 +188,7 @@ This section gives a brief overview of the example data. The data is in the dire
 
 
 ```
+setwd('{Muscle directory}/data/Li2019')
 hic_df<-qs::qread('hic_df.qs')
 head(hic_df)
 ```
@@ -224,7 +225,8 @@ library(dplyr)
 library(ggplot2)
 library(qs)
 options(scipen = 4)
-cell_type=readRDS('{Muscle directory}/figures/cell_type.rds')
+cell_type=data.frame(cell=hic_df$cell %>% unique,cluster=stringr::word(hic_df$cell %>% unique,1,sep="_"))
+#cell_type=readRDS('{Muscle directory}/data/Li2019/cell_type.rds')
 ```
 
 
