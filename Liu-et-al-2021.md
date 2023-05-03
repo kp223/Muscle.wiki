@@ -252,7 +252,7 @@ head(data_methyl_CH)
 ### 4. Result visualization
 
 
-Load required packages for UMAP plotting of Muscle result. Note that **cell_type** contains cell type information for visualization.
+Open R and load required packages for UMAP plotting of Muscle result. Note that **cell_type** contains cell type information for visualization.
 
 ```
 library("RColorBrewer")
