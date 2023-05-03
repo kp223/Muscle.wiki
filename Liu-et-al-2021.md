@@ -64,7 +64,7 @@ Before running **Muscle.sh** file, change two configuration files in **wrapper**
 hyperparameters for running Muscle.
 
 
-- b. For **config_file_preprocess.R**, only change **dir_data** and **dir_functions**. In case **parallel** does not exist, one can set **GNU=FALSE**. Moreover, if multiple servers are available for GNU 
+- b. For **config_file_preprocess.R**, only change **dir_data** and **dir_functions**. In case **parallel** does exist, one can set **GNU=TRUE**. Moreover, if multiple servers are available for GNU 
 parallel, one can set ssh argument such as **ssh='server01,server02,server03'**. Note that **ssh=NULL** should be used when **parallel** does not exist.
 
 
@@ -95,7 +95,7 @@ only_zero_entries=FALSE
 
 
 #If GNU parllel exists, type TRUE. Otherwise, FALSE. 
-GNU=TRUE
+GNU=FALSE
 
 
 #server names for gnu parallel. If exists, list them with comma without space. e.g., 'server01,server02'
@@ -114,7 +114,7 @@ sizefile='mm10.chrom.sizes'
 
 
 
-- c. For **config_file_model.R**, only change **dir_data**,**dir_functions**, **dir_out**. Similar to **config_file_preprocess.R** file, in case **parallel** does not exist, one can set **GNU=FALSE**. Moreover, if 
+- c. For **config_file_model.R**, only change **dir_data**,**dir_functions**, **dir_out**. Similar to **config_file_preprocess.R** file, in case **parallel** exists, one can set **GNU=TRUE**. Moreover, if 
 multiple servers are available for GNU parallel, one can set ssh argument such as **ssh='server01,server02,server03'**. Note that **ssh=NULL** should be used when **parallel** 
 does not exist.
 
@@ -156,7 +156,7 @@ modality="All" #When all Hi-C, mCG, mCH are analyzed
 Bulk_exist=FALSE
 
 #If GNU parllel exists, type TRUE. Otherwise, FALSE. 
-GNU=TRUE
+GNU=FALSE
 
 #tolerance level for each rank 1 update 
 tol=0.00001
