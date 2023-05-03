@@ -230,7 +230,7 @@ head(data_methyl_CG)
 ### 4. Result visualization
 
 
-Load required packages for UMAP plotting of Muscle result. Note that **cell_type** contains cell type information for visualization.
+Open R and load required packages for UMAP plotting of Muscle result. Note that **cell_type** contains cell type information for visualization.
 
 ```
 library("RColorBrewer")
@@ -251,16 +251,10 @@ The R codes below obtains two UMAP coordinates of the cell loading vectors, whic
 Notice that the object **Muscle_result** contains parameter estimates for all chromosomes: loci loadings (A,B) and cell loading (C). Since the cell loading is the same for all chromosomes and data moadalities, we can simply use the first chromosome's cell loading (C) as the embedding object.
 
 ```
-colourCount = length(unique(cell_type[,2]))
-getPalette = colorRampPalette(brewer.pal(12, "Paired"))
-color_sch=getPalette(colourCount)
-color_sch[5]="black"
-color_sch[4]='red'
-
 
 dir_out='{Muscle directory}/results/example/'
 
-Muscle_result=readRDS(paste0(dir_out,'HiC_result_final__rank35.rds'))
+Muscle_result=readRDS(paste0(dir_out,'HiC_result_final__rank13.rds'))
 
 embeddings=(Muscle_result[[1]]$C)
 rownames(embeddings)=cell_type[,1]
@@ -271,8 +265,8 @@ tmp = data.frame(tmp)
 colnames(tmp) = c("X1", "X2")
 Muscle_all<-ggplot(tmp, aes(x = X1, y = X2))+ labs(color = "Cell Type")  + ylab("UMAP 2") +
         xlab("UMAP 1") + theme_bw(base_size = 15)+
-scale_color_manual(values=color_sch) + 
-guides(colour = guide_legend(override.aes = list(size = 3)))+ geom_point(aes(color = cell_type[,2]),size=0.1)+
+scale_color_viridis(option="viridis", discrete = TRUE) + 
+guides(colour = guide_legend(override.aes = list(size = 3)))+ geom_point(aes(color = cell_type[,2]),size=2)+
 ggtitle("UMAP Cell loading (Muscle, All data)")
 print(Muscle_all)
 
