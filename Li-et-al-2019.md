@@ -46,12 +46,7 @@ pacman::p_load(MASS,Matrix,dplyr,rTensor,reshape2,Rcpp,foreach,inline,parallel,d
 
 ### 2. Code description
 This section gives instruction for running the example data [(Li et al. 2019 data)](https://www.nature.com/articles/s41592-019-0502-z).
-Data can be downloaded from [this link](https://drive.google.com/drive/u/2/folders/1tLMQvBbOFE9f7iY9IvuzB3HzItPNJJIF). Make sure that you download the data to the directory (or folder) that you cloned Muscle to. e.g., If the directory of Muscle is '/Users/kp223/Muscle', the directory for the data you downloaded from the link should be '/Users/kp223/Muscle/data'. Make sure to unpack the compressed ".gz" files using the code below in the cmd terminal.
-
-```
-gunzip /{Muscle directory}/data/Li2019/*.gz
-```
-
+Data can be downloaded from [this link](https://drive.google.com/drive/u/2/folders/1tLMQvBbOFE9f7iY9IvuzB3HzItPNJJIF). Make sure that you download the data to the directory (or folder) that you cloned Muscle to. e.g., If the directory of Muscle is '/Users/kp223/Muscle', the directory for the data you downloaded from the link should be '/Users/kp223/Muscle/data'. 
 
 - a. First change directory to **wrapper** as below in cmd terminal. The {Muscle directory} is going to be the directory that you cloned the Muscle. e.g., 
 {Muscle directory} can be /Users/kp223/Muscle.
