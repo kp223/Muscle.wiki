@@ -61,9 +61,7 @@ hyperparameters for running Muscle.
 
 
 - b. For **config_file_preprocess.R**, change **dir_data** and **dir_functions**. In case **parallel** does not exist, one can set **GNU=FALSE**. Moreover, if multiple servers are available for GNU 
-parallel, one can set ssh argument such as **ssh='server01,server02,server03'**. Note that **ssh=NULL** should be used when **parallel** does not exist.
-
-In case the user runs into memory issue when running Muscle, we recommend to set **debias=FALSE**.
+parallel, one can set ssh argument such as **ssh='server01,server02,server03'**. Note that **ssh=NULL** should be used when **parallel** does not exist. In case the user runs into memory issue when running Muscle, we recommend to set **debias=FALSE**. Also make sure that you have set **sizefile='mm9.chrom.sizes'**. Li2019 data requires mm9 chromosome size file.
 
 
 
