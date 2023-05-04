@@ -46,7 +46,7 @@ pacman::p_load(MASS,Matrix,dplyr,rTensor,reshape2,Rcpp,RcppArmadillo,foreach,inl
 
 ### 2. Code description
 This section gives instruction for running the example data [(Li et al. 2019 data)](https://www.nature.com/articles/s41592-019-0502-z).
-Data can be downloaded from [this link](https://drive.google.com/drive/u/2/folders/18wmHF99eRvq2vZbjPZLD8pW1e8VFwX1o) under the folder Li2019. Make sure that you download the data to the directory (or folder) that you cloned Muscle to. e.g., If the directory of Muscle is '/Users/kp223/Muscle', the directory for the data you downloaded from the link should be '/Users/kp223/Muscle/data'. Also make sure to unzip the downloaded data folder from the drive.
+Data can be downloaded from [this link](https://drive.google.com/drive/u/2/folders/18wmHF99eRvq2vZbjPZLD8pW1e8VFwX1o) under the folder **Li2019**. Make sure that you download the data to the directory (or folder) that you cloned Muscle to. e.g., If the directory of Muscle is '/Users/kp223/Muscle', the directory for the data you downloaded from the link should be '/Users/kp223/Muscle/data'. Also make sure to unzip the downloaded data folder from the drive.
 
 - a. First change directory to **wrapper** as below in cmd terminal. The {Muscle directory} is going to be the directory that you cloned the Muscle. e.g., 
 {Muscle directory} can be /Users/kp223/Muscle.
@@ -60,8 +60,12 @@ Before running **Muscle.sh** file, change two configuration files in **wrapper**
 hyperparameters for running Muscle.
 
 
-- b. For **config_file_preprocess.R**, only change **dir_data** and **dir_functions**. In case **parallel** does not exist, one can set **GNU=FALSE**. Moreover, if multiple servers are available for GNU 
+- b. For **config_file_preprocess.R**, change **dir_data** and **dir_functions**. In case **parallel** does not exist, one can set **GNU=FALSE**. Moreover, if multiple servers are available for GNU 
 parallel, one can set ssh argument such as **ssh='server01,server02,server03'**. Note that **ssh=NULL** should be used when **parallel** does not exist.
+
+In case the user runs into memory issue when running Muscle, we recommend to set **debias=FALSE**.
+
+
 
 
 
@@ -111,9 +115,10 @@ sizefile='mm9.chrom.sizes'
 
 
 
-- c. For **config_file_model.R**, only change **dir_data**,**dir_functions**, **dir_out**. Similar to **config_file_preprocess.R** file, in case **parallel** does not exist, one can set **GNU=FALSE**. Moreover, if 
-multiple servers are available for GNU parallel, one can set ssh argument such as **ssh='server01,server02,server03'**. Note that **ssh=NULL** should be used when **parallel** 
-does not exist.
+- c. For **config_file_model.R**, change **dir_data**,**dir_functions**, **dir_out**. Similar to **config_file_preprocess.R** file, in case **parallel** does not exist, one can set **GNU=FALSE**. Moreover, if 
+multiple servers are available for GNU parallel, one can set ssh argument such as **ssh='server01,server02,server03'**. Note that **ssh=NULL** should be used when **parallel** does not exist.
+
+It is also important to note that **modality="HiC+CG"** should be used for the Li2019 data, since there is no mCH matrix for this data. 
 
 
 
