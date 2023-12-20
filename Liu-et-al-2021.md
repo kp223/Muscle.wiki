@@ -260,7 +260,7 @@ library(dplyr)
 library(ggplot2)
 library(qs)
 options(scipen = 4)
-cell_type=readRDS('{Muscle directory}/figures/cell_type.rds')
+cell_type=readRDS('{Muscle directory}/figures/cell_type_Liu.rds')
 ```
 
 
