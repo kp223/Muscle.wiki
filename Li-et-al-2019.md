@@ -248,7 +248,7 @@ library(ggplot2)
 library(qs)
 options(scipen = 4)
 cell_type=data.frame(cell=hic_df$cell %>% unique,cluster=stringr::word(hic_df$cell %>% unique,1,sep="_"))
-#cell_type=readRDS('{Muscle directory}/data/Li2019/cell_type.rds')
+#cell_type=readRDS('{Muscle directory}/data/Li2019/cell_type_Li.rds')
 ```
 
 
