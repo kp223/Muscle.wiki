@@ -40,7 +40,7 @@ In R, run those codes that download the required packages for running Muscle.
 
 ```
 install.packages('pacman')
-pacman::p_load(MASS,Matrix,dplyr,rTensor,reshape2,Rcpp,RcppArmadillo,foreach,inline,parallel,doParallel,RSpectra,qs,gtools)
+pacman::p_load(MASS,Matrix,dplyr,rTensor,reshape2,Rcpp,RcppArmadillo,foreach,inline,parallel,doParallel,RSpectra,qs,gtools,purrr,furrr)
 ```
 
 
