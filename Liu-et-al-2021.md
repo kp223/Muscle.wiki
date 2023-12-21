@@ -208,7 +208,7 @@ bash Muscle.sh
 
 
 
-- e. After running Muscle one should choose ranks of scHi-C tensors, mCG, and mCH methylation matrices. Type the rank and hit enter. Muscle provides eigen value trace plots 'svd_plot.pdf', 'svd_mCG_plot.pdf' ,and 'svd_mCH_plot.pdf', consequetively. We recommend to choose rank for each data as the elbow point of the plot. For our analysis, we used R=40 for scHi-C, R=30 for mCG methylation matrix, and R=35 for mCH methylation matrix. The queries will be as below in the terminal.
+- e. After running Muscle one could choose ranks of scHi-C tensors, mCG, or mCH methylation matrices, if the corresponding **Rank** value is chosen as 0 in the configuration files. Type the rank and hit enter. Muscle provides eigen value trace plots 'svd_plot.pdf', 'svd_mCG_plot.pdf' ,and 'svd_mCH_plot.pdf', consequetively. We recommend to choose rank for each data as the elbow point of the plot. For our analysis, we used R=40 for scHi-C, R=30 for mCG methylation matrix, and R=35 for mCH methylation matrix. The queries will be as below in the terminal.
 
 
 ```
