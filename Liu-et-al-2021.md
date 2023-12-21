@@ -165,9 +165,9 @@ modality="All" #When all Hi-C, mCG, mCH are analyzed
 #( 0 (default) : it means to choose rank based on the screeplot of SVD, e.g., Rank_HiC=0 means that the rank for Hi-C data is chosen based on SVD of Hi-C.)
 #( R : it means to set the rank as R, e.g., Rank_HiC=30 means that the rank for Hi-C data is 30. R is nonzero in this case.)
 
-Rank_HiC=0
-Rank_mCG=0
-Rank_mCH=0
+Rank_HiC=40
+Rank_mCG=30
+Rank_mCH=35
 
 
 
